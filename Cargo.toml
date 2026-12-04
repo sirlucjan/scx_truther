@@ -4,23 +4,22 @@ version = "0.6.2"
 edition = "2024"
 rust-version = "1.91"
 license = "GPL-2.0-only"
-description = "A useless scheduler for sched-ext (rustland-core) that dispenses astrology, conspiracy theories, numerology, and cryptid sightings instead of scheduling anything"
+description = "A useless scheduler for sched-ext (Rust BPF on scx_rustsched) that dispenses astrology, conspiracy theories, numerology, and cryptid sightings on top of a global FIFO"
+# scx_rustsched is not on crates.io, and a crate with git dependencies
+# cannot be published.
+publish = false
 
+# scx_rustsched_loader, scx_rustsched_build and the scx_rustsched of
+# bpf/Cargo.toml have to be the same revision of sched-ext/scx: the build
+# script reads the kfunc catalog of the runtime the BPF crate is built on.
 [dependencies]
-scx_rustland_core = "2.4.15"
-scx_utils = "1.1.4"
-anyhow = "1"
-plain = "0.2"
-procfs = "0.18"
-ctrlc = { version = "3", features = ["termination"] }
-libbpf-rs = "=0.26.2"
-libc = "0.2"
+clap = { version = "4", features = ["derive"] }
 log = "0.4"
-env_logger = "0.11"
+procfs = "0.18"
+scx_rustsched_loader = { git = "https://github.com/sched-ext/scx", rev = "46541c2c06b6aede71415516c5dc743b1a8b01a0" }
 
 [build-dependencies]
-scx_cargo = "1.1.4"
-scx_rustland_core = "2.4.15"
+scx_rustsched_build = { git = "https://github.com/sched-ext/scx", rev = "46541c2c06b6aede71415516c5dc743b1a8b01a0" }
 
 [lib]
 name = "scx_truther"

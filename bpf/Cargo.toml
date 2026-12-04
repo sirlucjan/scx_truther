@@ -1,0 +1,25 @@
+[package]
+name = "scx_truther_kernel"
+version = "0.6.2"
+edition = "2024"
+license = "GPL-2.0-only"
+publish = false
+
+# Built for the BPF target by ../build.rs, with build-std, so a workspace
+# of its own.
+[workspace]
+
+[features]
+# scx_bpf_cid_topo() takes the structure's size.
+topo_size = ["scx_rustsched/topo_size"]
+
+# The same revision as scx_rustsched_loader and scx_rustsched_build in
+# ../Cargo.toml.
+[dependencies]
+scx_rustsched = { git = "https://github.com/sched-ext/scx", rev = "46541c2c06b6aede71415516c5dc743b1a8b01a0" }
+
+[profile.release]
+debug = 2
+lto = true
+codegen-units = 1
+panic = "abort"
