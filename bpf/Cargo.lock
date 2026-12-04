@@ -23,7 +23,7 @@ source = "git+https://github.com/sched-ext/scx?rev=46541c2c06b6aede71415516c5dc7
 
 [[package]]
 name = "scx_truther_kernel"
-version = "0.6.2"
+version = "0.7.0"
 dependencies = [
  "scx_rustsched",
 ]
