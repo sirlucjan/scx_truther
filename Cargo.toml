@@ -3,7 +3,7 @@ name = "scx_truther"
 version = "0.6.2"
 edition = "2024"
 rust-version = "1.91"
-license = "MIT OR Apache-2.0"
+license = "GPL-2.0-only"
 description = "A useless scheduler for sched-ext (rustland-core) that dispenses astrology, conspiracy theories, numerology, and cryptid sightings instead of scheduling anything"
 
 [dependencies]

@@ -37,3 +37,7 @@ It registers as a sched-ext scheduler and tells you the truth.
 cargo build
 ./target/debug/scx_truther
 ```
+
+## License
+
+GPL-2.0-only, see [LICENSE](LICENSE).
