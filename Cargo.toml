@@ -45,3 +45,18 @@ inherits = "release"
 lto = false
 codegen-units = 32
 panic = "abort"
+
+[profile.release-dist]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+debug = "line-tables-only"
+strip = "none"
+panic = "unwind"
+
+[profile.ci]
+inherits = "dev"
+debug = 0
+incremental = false
+strip = true
+lto = false
