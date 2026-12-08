@@ -16,10 +16,10 @@ publish = false
 clap = { version = "4", features = ["derive"] }
 log = "0.4"
 procfs = "0.18"
-scx_rustsched_loader = { git = "https://github.com/sched-ext/scx", rev = "2ad26189d7cb04c182c19644a336979f484012ed" }
+scx_rustsched_loader = { git = "https://github.com/sched-ext/scx", rev = "2507408cf9f098918bdf75b349d53b68d1fd9af1" }
 
 [build-dependencies]
-scx_rustsched_build = { git = "https://github.com/sched-ext/scx", rev = "2ad26189d7cb04c182c19644a336979f484012ed" }
+scx_rustsched_build = { git = "https://github.com/sched-ext/scx", rev = "2507408cf9f098918bdf75b349d53b68d1fd9af1" }
 
 [lib]
 name = "scx_truther"
