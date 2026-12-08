@@ -16,7 +16,7 @@ topo_size = ["scx_rustsched/topo_size"]
 # The same revision as scx_rustsched_loader and scx_rustsched_build in
 # ../Cargo.toml.
 [dependencies]
-scx_rustsched = { git = "https://github.com/sched-ext/scx", rev = "2507408cf9f098918bdf75b349d53b68d1fd9af1" }
+scx_rustsched = { git = "https://github.com/sched-ext/scx", rev = "52fec0f821ee8a8f0342881c48126ad7da37d76f" }
 
 [profile.release]
 debug = 2
