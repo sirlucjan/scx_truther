@@ -968,7 +968,7 @@ dependencies = [
 [[package]]
 name = "scx_cargo"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 dependencies = [
  "anyhow",
  "bindgen",
@@ -983,18 +983,18 @@ dependencies = [
  "tracing",
  "tracing-subscriber",
  "version-compare",
- "walkdir 3.0.0",
+ "walkdir",
 ]
 
 [[package]]
 name = "scx_rustsched_abi"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 
 [[package]]
 name = "scx_rustsched_build"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 dependencies = [
  "libbpf-rs",
 ]
@@ -1002,7 +1002,7 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_loader"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 dependencies = [
  "anyhow",
  "clap",
@@ -1022,18 +1022,17 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_macros"
 version = "1.1.4"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 
 [[package]]
 name = "scx_stats"
 version = "2.0.0"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 dependencies = [
  "anyhow",
  "crossbeam",
  "libc",
  "log",
- "proc-macro2",
  "quote",
  "serde",
  "serde_json",
@@ -1054,7 +1053,7 @@ dependencies = [
 [[package]]
 name = "scx_utils"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=52fec0f821ee8a8f0342881c48126ad7da37d76f#52fec0f821ee8a8f0342881c48126ad7da37d76f"
+source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
 dependencies = [
  "anyhow",
  "bindgen",
@@ -1063,25 +1062,18 @@ dependencies = [
  "glob",
  "hex",
  "lazy_static",
- "libbpf-cargo",
  "libbpf-rs",
  "libc",
  "log",
  "nix 0.32.0",
  "num",
  "paste",
- "regex",
  "ruzstd",
  "scx_cargo",
  "scx_stats",
  "serde",
  "sscanf",
  "tar",
- "tempfile",
- "tracing",
- "tracing-subscriber",
- "version-compare",
- "walkdir 2.5.1",
 ]
 
 [[package]]
@@ -1096,9 +1088,9 @@ dependencies = [
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -1106,18 +1098,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1423,9 +1415,9 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "unicode-segmentation"
-version = "1.13.3"
+version = "1.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
+checksum = "8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc"
 
 [[package]]
 name = "unicode-width"
@@ -1463,19 +1455,9 @@ dependencies = [
 
 [[package]]
 name = "walkdir"
-version = "2.5.1"
+version = "3.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b42e295b7452c4604982280d8586001fcad9b8b201cac67bca9771e7a7475403"
-dependencies = [
- "same-file",
- "winapi-util",
-]
-
-[[package]]
-name = "walkdir"
-version = "3.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05d7cdb816457d06cd03c1acc71e66b07779ebd36f79365ba39d11f67e2f4886"
+checksum = "6897e18abc193f58aec41069822e567ed64bd0a906f9fcf8165cc6e64c0f4ed7"
 dependencies = [
  "cc",
  "libc",
