@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "scx_rustsched"
 version = "1.1.4"
-source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
+source = "git+https://github.com/sched-ext/scx?rev=752d510a27ce7e9339c5f3bcbf0b6635ece62055#752d510a27ce7e9339c5f3bcbf0b6635ece62055"
 dependencies = [
  "scx_rustsched_abi",
  "scx_rustsched_macros",
@@ -14,12 +14,12 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_abi"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
+source = "git+https://github.com/sched-ext/scx?rev=752d510a27ce7e9339c5f3bcbf0b6635ece62055#752d510a27ce7e9339c5f3bcbf0b6635ece62055"
 
 [[package]]
 name = "scx_rustsched_macros"
 version = "1.1.4"
-source = "git+https://github.com/sched-ext/scx?rev=28479fb7bcc21fc993f1efd79dc984e2ee218f33#28479fb7bcc21fc993f1efd79dc984e2ee218f33"
+source = "git+https://github.com/sched-ext/scx?rev=752d510a27ce7e9339c5f3bcbf0b6635ece62055#752d510a27ce7e9339c5f3bcbf0b6635ece62055"
 
 [[package]]
 name = "scx_truther_kernel"
