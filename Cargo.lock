@@ -924,9 +924,9 @@ checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
 name = "rustc-hash"
-version = "2.1.4"
+version = "2.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ca420ddf5554e546a707e0ecb8bd311d505ee00b40982a7064b8bdc48aa59336"
+checksum = "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf"
 
 [[package]]
 name = "rustix"
@@ -968,7 +968,7 @@ dependencies = [
 [[package]]
 name = "scx_cargo"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 dependencies = [
  "anyhow",
  "bindgen",
@@ -989,12 +989,12 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_abi"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 
 [[package]]
 name = "scx_rustsched_build"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 dependencies = [
  "libbpf-rs",
 ]
@@ -1002,7 +1002,7 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_loader"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 dependencies = [
  "anyhow",
  "clap",
@@ -1022,12 +1022,12 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_macros"
 version = "1.1.4"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 
 [[package]]
 name = "scx_stats"
 version = "2.0.0"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 dependencies = [
  "anyhow",
  "crossbeam",
@@ -1053,7 +1053,7 @@ dependencies = [
 [[package]]
 name = "scx_utils"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=4962724e96cbfa82fea188e97e819a2cadc44ebe#4962724e96cbfa82fea188e97e819a2cadc44ebe"
+source = "git+https://github.com/sched-ext/scx?rev=706698153c867da4819c82b38b0f8a5be3c952b4#706698153c867da4819c82b38b0f8a5be3c952b4"
 dependencies = [
  "anyhow",
  "bindgen",
@@ -1339,9 +1339,9 @@ dependencies = [
 
 [[package]]
 name = "tracing"
-version = "0.1.44"
+version = "0.1.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+checksum = "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77"
 dependencies = [
  "pin-project-lite",
  "tracing-attributes",
@@ -1381,9 +1381,9 @@ dependencies = [
 
 [[package]]
 name = "tracing-subscriber"
-version = "0.3.23"
+version = "0.3.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319"
+checksum = "9e98ad6ef3fc67ef03a0d0907ced80cb96de58862a9bcca4cb7b97405178c213"
 dependencies = [
  "chrono",
  "nu-ansi-term",
@@ -1621,9 +1621,9 @@ dependencies = [
 
 [[package]]
 name = "zlib-rs"
-version = "0.6.9"
+version = "0.6.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac"
+checksum = "7e4ed0bf7436019eef56a2c8f4a7a7b420b63852ef94040b93a82877682feb14"
 
 [[package]]
 name = "zmij"
