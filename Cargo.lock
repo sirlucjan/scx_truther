@@ -175,9 +175,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.14.0"
+version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e2c83b047f9bcb5587644e37662f4d130495e397921920a78a9f7508bb9f9fc9"
+checksum = "6bcc41d6ea6a5a81790848dd0b869637a838ca83a3947105d9d9e415cb25f915"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -968,7 +968,7 @@ dependencies = [
 [[package]]
 name = "scx_cargo"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 dependencies = [
  "anyhow",
  "bindgen",
@@ -989,12 +989,12 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_abi"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 
 [[package]]
 name = "scx_rustsched_build"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 dependencies = [
  "libbpf-rs",
 ]
@@ -1002,7 +1002,7 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_loader"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 dependencies = [
  "anyhow",
  "clap",
@@ -1022,12 +1022,12 @@ dependencies = [
 [[package]]
 name = "scx_rustsched_macros"
 version = "1.1.4"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 
 [[package]]
 name = "scx_stats"
 version = "2.0.0"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 dependencies = [
  "anyhow",
  "crossbeam",
@@ -1053,7 +1053,7 @@ dependencies = [
 [[package]]
 name = "scx_utils"
 version = "1.1.5"
-source = "git+https://github.com/sched-ext/scx?rev=db1614b7428a3a79b28262211d30393b1aac3aff#db1614b7428a3a79b28262211d30393b1aac3aff"
+source = "git+https://github.com/sched-ext/scx?rev=212d66b2f4e89feca4b6600e347c40f083302824#212d66b2f4e89feca4b6600e347c40f083302824"
 dependencies = [
  "anyhow",
  "bindgen",
